@@ -1,0 +1,22 @@
+body {
+  font-family: DejaVu Sans Mono, monospace
+}
+
+.top {
+  display: flex;
+  flex-direction: row;
+}
+
+.controls {
+  width: 400px;
+  height: 500px;
+  margin: 100px;
+  padding: 10px;
+  border: 1px solid #000000;
+  overflow-y: scroll;
+}
+
+.game {
+  display: flex;
+  flex-direction: row;
+}
